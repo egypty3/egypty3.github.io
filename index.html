@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarek Mamdouh | Senior Web & Mobile Developer</title>
+  <meta name="description" content="Portfolio of Tarek Mamdouh, a Senior Web & Mobile Developer specializing in building advanced applications with high-performance architectures.">
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/box.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Let's use the standard Bootstrap CDN link that is known to work -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-gradient" href="#" id="nav-brand">Tarek.Dev</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home" id="link-home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about" id="link-about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" id="link-skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" id="link-projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" id="link-contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <span class="badge bg-secondary mb-3 px-3 py-2 text-uppercase tracking-wider">Senior Developer</span>
+          <h1 class="display-3 fw-bold mb-4">
+            Hi, I'm <span class="text-gradient">Tarek Mamdouh</span>
+          </h1>
+          <h2 class="h3 mb-4 text-muted">
+            I build <span id="typed-text" class="text-gradient fw-bold"></span>
+          </h2>
+          <p class="lead text-muted mb-5">
+            Highly accomplished Senior Web & Mobile Developer with a proven track record of architecting, building, and deploying advanced cross-platform solutions and robust enterprise architectures.
+          </p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#contact" class="btn btn-modern-primary d-inline-flex align-items-center gap-2" id="btn-hero-contact">
+              Let's Connect <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#projects" class="btn btn-modern-outline" id="btn-hero-projects">View Projects</a>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1200">
+          <!-- Code Block Illustration -->
+          <div class="code-window floating-element">
+            <div class="code-header">
+              <div class="code-dots">
+                <span class="code-dot red"></span>
+                <span class="code-dot yellow"></span>
+                <span class="code-dot green"></span>
+              </div>
+              <span class="ms-3 text-muted small">tarek_mamdouh.json</span>
+            </div>
+            <div class="code-body">
+              <pre><code class="text-info">{</code>
+  <code class="text-warning">"name"</code>: <code class="text-success">"Tarek Mamdouh"</code>,
+  <code class="text-warning">"role"</code>: <code class="text-success">"Senior Web/Mobile Developer"</code>,
+  <code class="text-warning">"experience"</code>: <code class="text-success">"10+ Years"</code>,
+  <code class="text-warning">"skills"</code>: [
+    <code class="text-success">"Flutter"</code>, <code class="text-success">"React Native"</code>, <code class="text-success">"Angular"</code>, 
+    <code class="text-success">"ASP.NET Core"</code>, <code class="text-success">"Node.js"</code>, <code class="text-success">"TypeScript"</code>
+  ],
+  <code class="text-warning">"focus"</code>: <code class="text-success">"Advanced Architectures & High Performance Apps"</code>,
+  <code class="text-warning">"availableForHire"</code>: <code class="text-info">true</code>
+<code class="text-info">}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 my-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 order-2 order-lg-1" data-aos="fade-up" data-aos-duration="1000">
+          <div class="row g-4">
+            <div class="col-6">
+              <div class="glass-panel p-4 rounded-4 text-center">
+                <h3 class="display-5 fw-bold text-gradient mb-1">10+</h3>
+                <p class="text-muted mb-0">Years Experience</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-panel p-4 rounded-4 text-center">
+                <h3 class="display-5 fw-bold text-gradient mb-1">50+</h3>
+                <p class="text-muted mb-0">Apps Deployed</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-panel p-4 rounded-4 text-center">
+                <h3 class="display-5 fw-bold text-gradient mb-1">99%</h3>
+                <p class="text-muted mb-0">Client Satisfaction</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-panel p-4 rounded-4 text-center">
+                <h3 class="display-5 fw-bold text-gradient mb-1">24/7</h3>
+                <p class="text-muted mb-0">Support & Delivery</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-duration="800">
+          <h2 class="display-5 fw-bold mb-4">Designing & Coding <br><span class="text-gradient">Without Boundaries</span></h2>
+          <p class="text-muted mb-4">
+            I specialize in bridging the gap between high-level architectural designs and clean, robust codebase implementations. With deep expertise across mobile ecosystems and web tech stacks, I create products that scale seamlessly.
+          </p>
+          <p class="text-muted mb-4">
+            Whether it's building interactive user interfaces using Flutter and Angular, or setting up secure APIs using ASP.NET Core and Express, I focus on performance, security, and developer ergonomics.
+          </p>
+          <a href="#contact" class="btn btn-modern-outline" id="btn-about-hire">Hire Me Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5 my-5">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="display-5 fw-bold">Technical <span class="text-gradient">Superpowers</span></h2>
+        <p class="text-muted">The technologies and tools I use to bring ideas to life.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Web Dev -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-panel p-4 rounded-4 h-100">
+            <div class="icon-box">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <h3 class="h4 mb-3 fw-bold">Web Development</h3>
+            <p class="text-muted mb-4">Crafting blazing fast, responsive, and SEO-friendly single-page and server-rendered web applications.</p>
+            <div>
+              <span class="tech-badge">Angular</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">HTML5/CSS3</span>
+              <span class="tech-badge">Bootstrap</span>
+              <span class="tech-badge">TailwindCSS</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mobile Dev -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-panel p-4 rounded-4 h-100">
+            <div class="icon-box">
+              <i class="bi bi-phone"></i>
+            </div>
+            <h3 class="h4 mb-3 fw-bold">Mobile Development</h3>
+            <p class="text-muted mb-4">Designing responsive, native-feeling cross-platform mobile apps for both iOS and Android platforms.</p>
+            <div>
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">Dart</span>
+              <span class="tech-badge">React Native</span>
+              <span class="tech-badge">Android Studio</span>
+              <span class="tech-badge">iOS Development</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend/Cloud -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-panel p-4 rounded-4 h-100">
+            <div class="icon-box">
+              <i class="bi bi-database-fill-gear"></i>
+            </div>
+            <h3 class="h4 mb-3 fw-bold">Backend & Devops</h3>
+            <p class="text-muted mb-4">Building secure, scalable, and highly available server architectures and API layers.</p>
+            <div>
+              <span class="tech-badge">.NET Core</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express</span>
+              <span class="tech-badge">RESTful APIs</span>
+              <span class="tech-badge">SQL Server</span>
+              <span class="tech-badge">Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5 my-5">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="display-5 fw-bold">Advanced <span class="text-gradient">Applications</span></h2>
+        <p class="text-muted">A collection of premium digital experiences crafted recently.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="glass-panel p-0 rounded-4 overflow-hidden h-100">
+            <div class="p-4">
+              <span class="badge bg-secondary mb-2 px-3">Mobile & Backend</span>
+              <h3 class="h4 fw-bold">ATravel E-Commerce Platform</h3>
+              <p class="text-muted">A robust tourism and travel reservation ecosystem built with Flutter mobile client connected to an ASP.NET Core API server.</p>
+              <div class="mt-3">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">ASP.NET Core</span>
+                <span class="tech-badge">SQL Server</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="glass-panel p-0 rounded-4 overflow-hidden h-100">
+            <div class="p-4">
+              <span class="badge bg-secondary mb-2 px-3">Web & Security</span>
+              <h3 class="h4 fw-bold">OodyApps Corporate Hub</h3>
+              <p class="text-muted">High-performance corporate hub designed with Angular front-end featuring rich analytics and secure admin dash panels.</p>
+              <div class="mt-3">
+                <span class="tech-badge">Angular</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">TypeScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 my-5">
+    <div class="container">
+      <div class="glass-panel p-5 rounded-5" data-aos="fade-up" data-aos-duration="1000">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold mb-3">Let's build something <span class="text-gradient">extraordinary</span></h2>
+            <p class="text-muted mb-4">
+              Have an idea or a project in mind? Reach out! I am available for full-time roles, contract work, and consulting opportunities.
+            </p>
+            
+            <div class="d-flex flex-column gap-3">
+              <a href="tel:+201227095997" class="contact-link-card" id="contact-tel">
+                <div class="icon-box mb-0" style="width:40px; height:40px; min-width:40px;">
+                  <i class="bi bi-telephone-fill" style="font-size: 1.1rem;"></i>
+                </div>
+                <div>
+                  <span class="d-block text-muted small">Call/WhatsApp</span>
+                  <span class="fw-bold">+20 122 709 5997</span>
+                </div>
+              </a>
+              
+              <a href="mailto:egypty3@gmail.com" class="contact-link-card" id="contact-email">
+                <div class="icon-box mb-0" style="width:40px; height:40px; min-width:40px;">
+                  <i class="bi bi-envelope-fill" style="font-size: 1.1rem;"></i>
+                </div>
+                <div>
+                  <span class="d-block text-muted small">Email Address</span>
+                  <span class="fw-bold">egypty3@gmail.com</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          
+          <div class="col-lg-6">
+            <!-- Contact Form Interface -->
+            <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully (demo)!');">
+              <div class="mb-3">
+                <label for="form-name" class="form-label text-muted small">Your Name</label>
+                <input type="text" class="form-control bg-dark border-secondary text-white rounded-3 py-2" id="form-name" placeholder="John Doe" required>
+              </div>
+              <div class="mb-3">
+                <label for="form-email" class="form-label text-muted small">Email Address</label>
+                <input type="email" class="form-control bg-dark border-secondary text-white rounded-3 py-2" id="form-email" placeholder="john@example.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="form-message" class="form-label text-muted small">Message</label>
+                <textarea class="form-control bg-dark border-secondary text-white rounded-3 py-2" id="form-message" rows="4" placeholder="Describe your project details..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-modern-primary w-100 py-2 mt-3" id="btn-submit-message">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top border-secondary mt-5" style="background: rgba(8, 12, 20, 0.5);">
+    <div class="container text-center">
+      <p class="text-muted mb-0 small">
+        &copy; 2026 Tarek Mamdouh. All Rights Reserved. Built with <span class="text-gradient fw-bold">Bootstrap 5.3</span>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Typed.js (Typing Effect) -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- AOS (Animate On Scroll) JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  
+  <script>
+    // Initialize AOS
+    AOS.init({
+      once: true,
+      duration: 800,
+      easing: 'ease-out-quad'
+    });
+
+    // Initialize Typed.js
+    var typed = new Typed('#typed-text', {
+      strings: [
+        'Advanced Applications',
+        'Stunning Web Interfaces',
+        'High-Performance Mobile Apps',
+        'Scalable API Systems'
+      ],
+      typeSpeed: 50,
+      backSpeed: 30,
+      backDelay: 2000,
+      loop: true
+    });
+  </script>
+</body>
+</html>
